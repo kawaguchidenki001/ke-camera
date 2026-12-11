@@ -1,7 +1,7 @@
 // sw.js
 // 北方カメラ - PWA キャッシュ
 
-const VERSION = "v1.9.49";
+const VERSION = "v1.9.50";
 const APP_CACHE = `kitagata-cam-${VERSION}`;
 
 const PRECACHE = [
